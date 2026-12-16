@@ -14,14 +14,12 @@ for (const id of ["copy-ip", "copy-ip-2"]) {
 
 // Public status needs no key; mcsrvstat.us pings the server for us.
 async function loadStatus() {
-  const el = $("status");
-  const dot = '<span class="dot"></span>';
+  const el = $("live-count");
   try {
     const d = await (await fetch(`https://api.mcsrvstat.us/3/${IP}`)).json();
-    el.className = d.online ? "status on" : "status off";
-    el.innerHTML = dot + (d.online ? `${(d.players?.online ?? 0).toLocaleString()} players on Bagel SMP` : "Bagel SMP is offline");
+    el.textContent = d.online ? (d.players?.online ?? 0).toLocaleString() : "Offline";
   } catch {
-    el.innerHTML = dot + "couldn't check server status";
+    el.textContent = "?";
   }
 }
 loadStatus();
