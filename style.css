@@ -84,6 +84,10 @@ main { max-width: 780px; margin: 0 auto; padding: 0 20px 60px; }
 .perks li { display: flex; align-items: center; gap: 12px; }
 .perks span { font-size: 22px; }
 
+.quote { margin: 4px 0 20px; padding: 4px 0 4px 18px; border-left: 5px solid var(--ink); }
+.quote p { margin: 0 0 10px; font-size: 18px; line-height: 1.55; font-style: italic; }
+.quote .quote-sign { font-style: normal; font-weight: 900; margin: 0; }
+.note { color: var(--muted); margin-top: 6px; }
 .leader { display: flex; gap: 26px; align-items: flex-start; }
 .head { border-radius: 14px; image-rendering: pixelated; box-shadow: 0 6px 0 rgba(0, 0, 0, .25); flex-shrink: 0; background: var(--green2); }
 
