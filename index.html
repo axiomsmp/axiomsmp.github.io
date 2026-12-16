@@ -7,180 +7,156 @@
   <meta name="description" content="Axiom is a large-scale civilization on Bagel SMP, led by GoldenKingYT_. Join the founding roster.">
   <link rel="icon" href="logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="nav">
-    <a href="#" class="logo" aria-label="Axiom home"><img src="logo.svg" alt="" width="36" height="36"></a>
-    <nav class="pills">
-      <a href="#" class="active">Home</a>
+    <a href="#" class="logo" aria-label="Axiom home"><img src="logo.svg" alt="" width="32" height="32"><span>Axiom</span></a>
+    <nav class="links">
       <a href="#about">About</a>
       <a href="#roles">Roles</a>
       <a href="#plan">Plan</a>
       <a href="#faq">FAQ</a>
-      <a href="#join">Join</a>
     </nav>
-    <div class="nav-right">
-      <button class="ip-pill snow" id="copy-ip" type="button" aria-label="Copy server IP bagelsmp.com">
-        <span class="ip-icon">IP</span><span id="copy-label">bagelsmp.com</span>
-      </button>
-      <a class="discord-btn snow" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">
-        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18 18 0 0 0-5.5 0L8.6 3a19.5 19.5 0 0 0-4.9 1.4C.6 9 .1 13.5.3 18a19.8 19.8 0 0 0 6 3l1.3-2a12.7 12.7 0 0 1-2-1l.5-.4a14 14 0 0 0 11.8 0l.5.4-2 1 1.3 2a19.7 19.7 0 0 0 6-3c.4-5.2-.7-9.7-3.4-13.6ZM8.5 15.3c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
-        Discord
-      </a>
-    </div>
+    <a class="mc-btn mc-small primary" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Discord</a>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="kicker">Bagel SMP — a new civilization begins!</p>
-      <h1>Axiom</h1>
-      <p class="tagline">Join early. Make your mark. Help build an empire. 👑</p>
-      <div class="actions center">
-        <a class="yellow-btn" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join the founding roster</a>
-        <a class="ghost-btn" href="#about">Learn more</a>
+  <section class="hero">
+    <svg class="stars" id="stars" aria-hidden="true" viewBox="0 0 240 120" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges"></svg>
+    <svg class="scene" id="scene" aria-hidden="true" preserveAspectRatio="xMidYMax meet" shape-rendering="crispEdges"></svg>
+    <div class="hero-inner">
+      <h1 class="title">AXIOM<span class="splash" aria-hidden="true">Join early!</span></h1>
+      <p class="subtitle">A new civilization begins on Bagel SMP</p>
+      <div class="menu">
+        <a class="mc-btn primary wide" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join the founding roster</a>
+        <div class="menu-row">
+          <button class="mc-btn" id="copy-ip" type="button">Copy IP</button>
+          <a class="mc-btn" href="#about">Learn more</a>
+        </div>
       </div>
-    </section>
-
-    <section class="stats" aria-label="Server stats">
-      <div class="stat"><b id="live-count">…</b><span>on Bagel SMP right now</span></div>
-      <div class="stat"><b>~2,000</b><span>players every day</span></div>
-      <div class="stat"><b>Open</b><span>founding roster</span></div>
-      <div class="stat"><b>1</b><span>empire to build</span></div>
-    </section>
-
-    <p class="section-label" id="about">About</p>
-    <article class="card card-green snow">
-      <h2><img src="logo.svg" alt="" width="40" height="40">What's Axiom?</h2>
-      <p class="card-sub">A large-scale civilization on Bagel SMP.</p>
-      <p class="card-text">Bagel SMP is an active Minecraft server averaging around 2,000 players daily. Axiom is a civilization being launched there by GoldenKingYT_: not just a base or a small team, but something big, with dedicated players, ambitious builders, warriors, traders, and anyone willing to help shape a new empire.</p>
-      <p class="card-text">It's a new chapter, and it's just getting started. The people who join now are the ones who get to decide what it becomes.</p>
-    </article>
-
-    <p class="section-label" id="roles">Roles</p>
-    <h2 class="section-title">There's a place for you</h2>
-    <p class="section-intro">Whether you're into building, PvP, trading, diplomacy, or just being part of a massive community, Axiom needs you.</p>
-    <div class="role-grid">
-      <article class="role snow">
-        <span class="role-icon">🏰</span>
-        <h3>Builders</h3>
-        <p>Plan the capital, raise walls and monuments, and turn empty land into a city people want to live in.</p>
-      </article>
-      <article class="role snow">
-        <span class="role-icon">⚔️</span>
-        <h3>Warriors</h3>
-        <p>Fight in PvP, defend our land and members, and make sure everyone knows Axiom isn't a soft target.</p>
-      </article>
-      <article class="role snow">
-        <span class="role-icon">💰</span>
-        <h3>Traders</h3>
-        <p>Work the Bagel SMP economy, run the auction house and buy orders, and keep the empire rich.</p>
-      </article>
-      <article class="role snow">
-        <span class="role-icon">🤝</span>
-        <h3>Diplomats</h3>
-        <p>Talk to other teams, make alliances, settle disputes, and keep Axiom's name respected.</p>
-      </article>
-      <article class="role snow">
-        <span class="role-icon">🌾</span>
-        <h3>Farmers &amp; grinders</h3>
-        <p>Keep the food, materials and resources flowing so everyone else can build and fight.</p>
-      </article>
-      <article class="role snow">
-        <span class="role-icon">🎉</span>
-        <h3>Community</h3>
-        <p>Not sure where you fit? Just show up, hang out, and be part of something massive.</p>
-      </article>
+      <p class="online"><span class="dot"></span><span id="live-count">…</span> players on Bagel SMP right now</p>
     </div>
+  </section>
 
-    <p class="section-label" id="leader">Leader</p>
-    <article class="card card-yellow snow leader">
-      <img class="head" src="https://mc-heads.net/avatar/GoldenKingYT_/128" width="96" height="96" alt="GoldenKingYT_'s Minecraft head">
-      <div>
-        <h2>GoldenKingYT_</h2>
-        <p class="card-sub">Founder &amp; owner of Axiom</p>
-        <blockquote class="quote">
-          <p>“It's time for a new chapter. I'm looking to build something BIG: a powerful civilization with dedicated players, ambitious builders, warriors, traders, and anyone willing to help shape a new empire.”</p>
-        </blockquote>
-        <a class="black-btn" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Find him on Discord</a>
-      </div>
-    </article>
+  <div class="dirt">
+    <main>
+      <ul class="hotbar" aria-label="Axiom at a glance">
+        <li><b id="hotbar-online">…</b><span>online now</span></li>
+        <li><b>~2,000</b><span>players daily</span></li>
+        <li><b>Phase 1</b><span>of 4, recruiting</span></li>
+        <li><b>6</b><span>roles open</span></li>
+      </ul>
 
-    <p class="section-label" id="plan">The plan</p>
-    <h2 class="section-title">From founding roster to empire</h2>
-    <ol class="timeline">
-      <li class="now">
-        <span class="phase">Phase 1 · now</span>
-        <h3>The founding roster</h3>
-        <p>Gather the first members, set up the Discord, and pick roles. Founders get in before anyone else.</p>
-      </li>
-      <li>
-        <span class="phase">Phase 2</span>
-        <h3>The capital</h3>
-        <p>Claim land and build the first city: homes, farms, storage and a place for everyone to meet.</p>
-      </li>
-      <li>
-        <span class="phase">Phase 3</span>
-        <h3>Expansion</h3>
-        <p>Grow outward with roads, outposts and trade, and build up the strength to defend it all.</p>
-      </li>
-      <li>
-        <span class="phase">Phase 4</span>
-        <h3>Empire</h3>
-        <p>A powerful civilization known across Bagel SMP. Built by the people who joined early.</p>
-      </li>
-    </ol>
+      <section id="about" class="about">
+        <h2>What's Axiom?</h2>
+        <div class="cols">
+          <p class="lead">Bagel SMP is an active Minecraft server averaging around 2,000 players daily. Axiom is a large-scale civilization starting there, led by GoldenKingYT_.</p>
+          <p>Not a base and not a small team. The goal is something big: dedicated players, ambitious builders, warriors, traders, and anyone willing to help shape a new empire. It's a new chapter, and the people who join now decide what it becomes.</p>
+        </div>
+      </section>
 
-    <p class="section-label" id="faq">FAQ</p>
-    <div class="faq">
-      <details>
-        <summary>What is Bagel SMP?</summary>
-        <p>An active Minecraft survival server with an economy, auctions and bounties, averaging around 2,000 players a day. Connect with the IP <strong>bagelsmp.com</strong>.</p>
-      </details>
-      <details>
-        <summary>Is Axiom part of Bagel SMP's staff?</summary>
-        <p>No. Axiom is a player-run civilization on the server, founded and led by GoldenKingYT_.</p>
-      </details>
-      <details>
-        <summary>Do I need to be good at the game?</summary>
-        <p>No. Builders, fighters, traders and people who just want a community are all welcome. Dedication matters more than skill.</p>
-      </details>
-      <details>
-        <summary>Why is the Discord so empty?</summary>
-        <p>It's still being set up. More channels, roles and features will be added as the civilization grows.</p>
-      </details>
-      <details>
-        <summary>Why join now?</summary>
-        <p>Founding members get in first, help shape how Axiom is run, and get to say they were there from the start.</p>
-      </details>
-    </div>
+      <section id="roles">
+        <div class="mc-panel">
+          <h2 class="panel-title">There's a place for you</h2>
+          <p class="panel-sub">Building, PvP, trading, diplomacy, or just being part of a massive community.</p>
+          <ul class="slots">
+            <li><span class="slot"><span class="px" data-icon="pickaxe"></span></span><div><h3>Builders</h3><p>Plan the capital, raise the walls, turn empty land into a city.</p></div></li>
+            <li><span class="slot"><span class="px" data-icon="sword"></span></span><div><h3>Warriors</h3><p>PvP, defend our land, make sure Axiom isn't a soft target.</p></div></li>
+            <li><span class="slot"><span class="px" data-icon="emerald"></span></span><div><h3>Traders</h3><p>Work the auction house and buy orders. Keep the empire rich.</p></div></li>
+            <li><span class="slot"><span class="px" data-icon="scroll"></span></span><div><h3>Diplomats</h3><p>Talk to other teams, make alliances, settle disputes.</p></div></li>
+            <li><span class="slot"><span class="px" data-icon="wheat"></span></span><div><h3>Farmers</h3><p>Keep food and materials flowing so everyone can build and fight.</p></div></li>
+            <li><span class="slot"><span class="px" data-icon="heart"></span></span><div><h3>Everyone else</h3><p>Not sure where you fit? Show up and hang out.</p></div></li>
+          </ul>
+        </div>
+      </section>
 
-    <p class="section-label" id="join">Join</p>
-    <article class="card card-dark snow">
-      <h2>Be part of the founding roster!</h2>
-      <p class="card-text note">The Discord server is still being set up. More channels, roles and features will be added as the civilization grows.</p>
-      <ol class="steps">
-        <li><b>1</b><p>Log on to <strong>bagelsmp.com</strong> in Minecraft Java Edition.</p></li>
-        <li><b>2</b><p>Join the Axiom Discord and say hi.</p></li>
-        <li><b>3</b><p>Talk to GoldenKingYT_ to get invited to the team in-game.</p></li>
-      </ol>
-      <div class="actions">
-        <a class="yellow-btn" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join the Discord</a>
-        <button class="ghost-btn" id="copy-ip-2" type="button">Copy IP</button>
-      </div>
-    </article>
+      <section id="leader" class="leader">
+        <div class="leader-head">
+          <img class="head" src="https://mc-heads.net/avatar/GoldenKingYT_/128" width="72" height="72" alt="GoldenKingYT_'s Minecraft head">
+          <div><h2>GoldenKingYT_</h2><p class="role-tag">Founder &amp; owner</p></div>
+        </div>
+        <div class="chat" role="group" aria-label="Message from GoldenKingYT_">
+          <p><b>&lt;GoldenKingYT_&gt;</b> It's time for a new chapter.</p>
+          <p><b>&lt;GoldenKingYT_&gt;</b> I'm looking to build something BIG: a powerful civilization with dedicated players, ambitious builders, warriors, traders, and anyone willing to help shape a new empire.</p>
+          <p><b>&lt;GoldenKingYT_&gt;</b> Join early. Make your mark. Help build an empire.&nbsp;👑</p>
+        </div>
+      </section>
 
-    <section class="final">
-      <h2>Join early.<br>Make your mark.<br><span>Help build an empire.</span> 👑</h2>
-      <a class="yellow-btn" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join Axiom</a>
-    </section>
-  </main>
+      <section id="plan">
+        <h2>The plan</h2>
+        <ol class="advancements">
+          <li class="adv now"><span class="slot sm"><span class="px" data-icon="banner"></span></span><div><small>Phase 1 · in progress</small><h3>Founding roster</h3><p>Gather the first members, set up the Discord, pick roles.</p></div></li>
+          <li class="adv"><span class="slot sm"><span class="px" data-icon="pickaxe"></span></span><div><small>Phase 2 · locked</small><h3>The capital</h3><p>Claim land. Homes, farms, storage, somewhere to meet.</p></div></li>
+          <li class="adv"><span class="slot sm"><span class="px" data-icon="emerald"></span></span><div><small>Phase 3 · locked</small><h3>Expansion</h3><p>Roads, outposts, trade, and enough strength to defend it.</p></div></li>
+          <li class="adv"><span class="slot sm"><span class="px" data-icon="crown"></span></span><div><small>Phase 4 · locked</small><h3>Empire</h3><p>Known across Bagel SMP. Built by the people who joined early.</p></div></li>
+        </ol>
+      </section>
 
-  <footer>
-    <p>Axiom · a civilization on Bagel SMP · owned by GoldenKingYT_</p>
-    <p class="muted">Not affiliated with Bagel SMP staff or Mojang.</p>
-  </footer>
+      <section id="faq">
+        <h2>Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is Bagel SMP?</summary>
+            <p>An active Minecraft survival server with an economy, auctions and bounties, around 2,000 players a day. IP: <strong>bagelsmp.com</strong>.</p>
+          </details>
+          <details>
+            <summary>Is Axiom run by Bagel SMP staff?</summary>
+            <p>No. It's a player-run civilization on the server, founded and led by GoldenKingYT_.</p>
+          </details>
+          <details>
+            <summary>Do I need to be good at the game?</summary>
+            <p>No. Dedication matters more than skill.</p>
+          </details>
+          <details>
+            <summary>Why is the Discord so empty?</summary>
+            <p>It's still being set up. More channels, roles and features will be added as the civilization grows.</p>
+          </details>
+          <details>
+            <summary>Why join now?</summary>
+            <p>Founding members get in first and help shape how Axiom is run.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="join">
+        <h2>Be part of the founding roster</h2>
+        <p class="hint">Add the server, then come say hi.</p>
+        <div class="server">
+          <img src="logo.svg" alt="" width="64" height="64">
+          <div class="server-text">
+            <p class="server-name">Bagel SMP</p>
+            <p class="server-motd">bagelsmp.com · Java Edition</p>
+            <p class="server-motd green">Home of Axiom</p>
+          </div>
+          <div class="server-meta">
+            <span id="server-count">…</span>
+            <svg width="20" height="16" viewBox="0 0 10 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="6" width="1" height="2" fill="#55ff55"/><rect x="2" y="4" width="1" height="4" fill="#55ff55"/><rect x="4" y="3" width="1" height="5" fill="#55ff55"/><rect x="6" y="1" width="1" height="7" fill="#55ff55"/><rect x="8" y="0" width="1" height="8" fill="#55ff55"/></svg>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>Log on to <strong>bagelsmp.com</strong> in Minecraft Java Edition.</li>
+          <li>Join the Axiom Discord and say hi.</li>
+          <li>Talk to GoldenKingYT_ to get invited to the team in-game.</li>
+        </ol>
+        <p class="hint">The Discord is still being set up. More channels, roles and features are coming as the civilization grows.</p>
+        <div class="menu-row join-btns">
+          <a class="mc-btn primary" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join the Discord</a>
+          <button class="mc-btn" id="copy-ip-2" type="button">Copy IP</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <span>Axiom · owned by GoldenKingYT_</span>
+      <span>Not affiliated with Bagel SMP staff or Mojang</span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="slot sm"><span class="px" data-icon="emerald"></span></span>
+    <div><small>Advancement made!</small><p>IP copied: bagelsmp.com</p></div>
+  </div>
 
   <script src="app.js"></script>
 </body>
