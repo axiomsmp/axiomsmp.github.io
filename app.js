@@ -2,14 +2,14 @@ const IP = "bagelsmp.com";
 const $ = (id) => document.getElementById(id);
 
 let toastTimer;
-for (const id of ["copy-ip", "copy-ip-2"]) {
-  const btn = $(id);
+for (const btn of document.querySelectorAll("[data-copy]")) {
   btn.addEventListener("click", async () => {
     const toast = $("toast");
+    const value = btn.dataset.copy, label = btn.dataset.label || "IP";
     let copied = true;
-    try { await navigator.clipboard.writeText(IP); } catch { copied = false; }
-    toast.querySelector("small").textContent = copied ? "Advancement made!" : "Server IP";
-    toast.querySelector("p").textContent = copied ? `IP copied: ${IP}` : IP;
+    try { await navigator.clipboard.writeText(value); } catch { copied = false; }
+    toast.querySelector("small").textContent = copied ? "Advancement made!" : `Server ${label}`;
+    toast.querySelector("p").textContent = copied ? `${label} copied: ${value}` : value;
     if (copied) {
       const old = btn.textContent;
       btn.textContent = "Copied!";
@@ -51,6 +51,28 @@ async function loadStatus() {
 loadStatus();
 setInterval(loadStatus, 60000);
 
+// Discord's public invite endpoint allows cross-origin reads and needs no token.
+async function loadDiscord() {
+  try {
+    const d = await (await fetch("https://discord.com/api/v10/invites/Hp7UQEwPp?with_counts=true")).json();
+    if (d.approximate_member_count == null) throw 0;
+    $("hotbar-discord").textContent = d.approximate_member_count.toLocaleString();
+    $("discord-online").textContent = d.approximate_presence_count.toLocaleString();
+    document.querySelector(".discord-live").hidden = false;
+  } catch {
+    $("hotbar-discord").textContent = "?";
+  }
+}
+loadDiscord();
+
+// Mobile menu
+const menuBtn = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav");
+const setMenu = (open) => { nav.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); };
+menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+navLinks.forEach((a) => a.addEventListener("click", () => setMenu(false)));
+addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+
 function rng(seed) {
   return () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
 }
@@ -82,7 +104,10 @@ for (const el of document.querySelectorAll(".px[data-icon]")) {
 (function drawStars() {
   const r = rng(3);
   let s = "";
-  for (let i = 0; i < 70; i++) s += rect(Math.floor(r() * 240), Math.floor(r() * 90), 1, 1, "#fff", ` opacity="${(0.25 + r() * 0.75).toFixed(2)}"`);
+  for (let i = 0; i < 70; i++) {
+    const twinkle = i % 6 === 0 ? ` class="tw" style="animation-delay:${(r() * 4).toFixed(1)}s"` : "";
+    s += rect(Math.floor(r() * 240), Math.floor(r() * 90), 1, 1, "#fff", ` opacity="${(0.25 + r() * 0.75).toFixed(2)}"${twinkle}`);
+  }
   s += rect(196, 14, 10, 10, "#f4f1c9") + rect(198, 16, 3, 3, "#dcd8a8") + rect(202, 20, 2, 2, "#dcd8a8");
   $("stars").innerHTML = s;
 })();

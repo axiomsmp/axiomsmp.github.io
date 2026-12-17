@@ -178,10 +178,31 @@ section { padding-top: 72px; }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .5s, transform .5s; }
 .reveal.seen { opacity: 1; transform: none; }
 
+/* Java / Bedrock panels */
+.platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 22px; }
+.platform { display: grid; gap: 8px; align-content: start; padding: 16px; background: rgba(16, 0, 16, .9); border: 3px solid #2d0a63; outline: 3px solid #100010; }
+.platform h3 { color: var(--mc-yellow); }
+.muted { color: var(--mc-gray); font-size: 16px; }
+.platform dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; }
+.platform dt { color: var(--mc-gray); }
+.platform dd { margin: 0; color: var(--mc-green); }
+.platform-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.platform .mc-btn { justify-self: start; }
+.discord-live .dot { vertical-align: 1px; }
+.site-foot a { color: var(--mc-yellow); }
+
+/* stars twinkle */
+.tw { animation: twinkle 3s steps(3) infinite; }
+@keyframes twinkle { 50% { opacity: .1; } }
+
+.menu-toggle { display: none; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 30; padding: 8px 14px; background: #000; color: var(--mc-yellow); }
+.skip:focus { left: 8px; }
+
 summary:focus-visible, .links a:focus-visible, .logo:focus-visible { outline: 2px solid var(--mc-yellow); outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .splash, .toast { animation: none; }
+  .splash, .toast, .tw { animation: none; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
@@ -189,6 +210,15 @@ summary:focus-visible, .links a:focus-visible, .logo:focus-visible { outline: 2p
 @media (max-width: 720px) {
   .links { display: none; }
   .logo { margin-right: auto; }
+  .menu-toggle { display: inline-flex; order: 2; font-size: 20px; }
+  .nav { gap: 10px; }
+  .nav > .primary { order: 3; }
+  .nav.open .links {
+    display: grid; position: absolute; top: 100%; left: 0; right: 0; gap: 0; margin: 0;
+    background: #0b0b0b; border-bottom: 3px solid #000;
+  }
+  .nav.open .links a { padding: 14px 20px; border-top: 1px solid #333; font-size: 20px; }
+  .platforms { grid-template-columns: 1fr; }
   .hero { padding: 50px 20px 220px; }
   .scene { height: 230px; }
   .splash { right: -6px; bottom: -14px; font-size: 18px; }

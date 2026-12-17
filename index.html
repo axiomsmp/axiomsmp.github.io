@@ -5,19 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Axiom | a new civilization on Bagel SMP</title>
   <meta name="description" content="Axiom is a large-scale civilization on Bagel SMP, led by GoldenKingYT_. Join the founding roster.">
+  <link rel="canonical" href="https://axiomsmp.github.io/">
+  <meta name="theme-color" content="#3f8f2b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Axiom">
+  <meta property="og:url" content="https://axiomsmp.github.io/">
+  <meta property="og:title" content="Axiom | a new civilization on Bagel SMP">
+  <meta property="og:description" content="A large-scale Minecraft civilization on Bagel SMP, led by GoldenKingYT_. Join the founding roster at bagelsmp.com.">
+  <meta property="og:image" content="https://axiomsmp.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#about">Skip to content</a>
   <header class="nav">
     <a href="#" class="logo" aria-label="Axiom home"><img src="logo.svg" alt="" width="32" height="32"><span>Axiom</span></a>
-    <nav class="links">
+    <button class="menu-toggle mc-btn mc-small" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
+    <nav class="links" id="links">
       <a href="#about">About</a>
       <a href="#roles">Roles</a>
       <a href="#plan">Plan</a>
       <a href="#faq">FAQ</a>
+      <a href="#join">Join</a>
     </nav>
     <a class="mc-btn mc-small primary" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Discord</a>
   </header>
@@ -31,7 +45,7 @@
       <div class="menu">
         <a class="mc-btn primary wide" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join the founding roster</a>
         <div class="menu-row">
-          <button class="mc-btn" id="copy-ip" type="button">Copy IP</button>
+          <button class="mc-btn" id="copy-ip" type="button" data-copy="bagelsmp.com">Copy IP</button>
           <a class="mc-btn" href="#about">Learn more</a>
         </div>
       </div>
@@ -45,7 +59,7 @@
         <li><b id="hotbar-online">…</b><span>online now</span></li>
         <li><b>~2,000</b><span>players daily</span></li>
         <li><b>Phase 1</b><span>of 4, recruiting</span></li>
-        <li><b>6</b><span>roles open</span></li>
+        <li><b id="hotbar-discord">…</b><span>in the Discord</span></li>
       </ul>
 
       <section id="about" class="about">
@@ -138,21 +152,38 @@
             <svg width="20" height="16" viewBox="0 0 10 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="6" width="1" height="2" fill="#55ff55"/><rect x="2" y="4" width="1" height="4" fill="#55ff55"/><rect x="4" y="3" width="1" height="5" fill="#55ff55"/><rect x="6" y="1" width="1" height="7" fill="#55ff55"/><rect x="8" y="0" width="1" height="8" fill="#55ff55"/></svg>
           </div>
         </div>
+        <div class="platforms">
+          <div class="platform">
+            <h3>Java Edition</h3>
+            <p class="muted">PC / Mac</p>
+            <dl><dt>Address</dt><dd>bagelsmp.com</dd></dl>
+            <button class="mc-btn mc-small" type="button" data-copy="bagelsmp.com">Copy address</button>
+          </div>
+          <div class="platform">
+            <h3>Bedrock Edition</h3>
+            <p class="muted">Phone, console, Windows</p>
+            <dl><dt>Address</dt><dd>bagelsmp.com</dd><dt>Port</dt><dd>19132</dd></dl>
+            <div class="platform-btns">
+              <button class="mc-btn mc-small" type="button" data-copy="bagelsmp.com">Copy address</button>
+              <button class="mc-btn mc-small" type="button" data-copy="19132" data-label="Port">Copy port</button>
+            </div>
+          </div>
+        </div>
         <ol class="steps">
-          <li>Log on to <strong>bagelsmp.com</strong>. On Bedrock, use port <strong>19132</strong>.</li>
+          <li>Add <strong>bagelsmp.com</strong> as a server. On Bedrock, use port <strong>19132</strong>.</li>
           <li>Join the Axiom Discord and say hi.</li>
           <li>Talk to GoldenKingYT_ to get invited to the team in-game.</li>
         </ol>
-        <p class="hint">The Discord is still being set up. More channels, roles and features are coming as the civilization grows.</p>
+        <p class="hint"><span class="discord-live" hidden><span class="dot"></span><span id="discord-online">…</span> online in the Discord right now. </span>It's still being set up, so more channels, roles and features are coming as the civilization grows.</p>
         <div class="menu-row join-btns">
           <a class="mc-btn primary" href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Join the Discord</a>
-          <button class="mc-btn" id="copy-ip-2" type="button">Copy IP</button>
+          <button class="mc-btn" id="copy-ip-2" type="button" data-copy="bagelsmp.com">Copy IP</button>
         </div>
       </section>
     </main>
 
     <footer class="site-foot">
-      <span>Axiom · owned by GoldenKingYT_</span>
+      <span>Axiom · owned by GoldenKingYT_ · <a href="https://discord.gg/Hp7UQEwPp" target="_blank" rel="noopener">Discord</a> · <a href="#">Back to top</a></span>
       <span>Not affiliated with Bagel SMP staff or Mojang</span>
     </footer>
   </div>
